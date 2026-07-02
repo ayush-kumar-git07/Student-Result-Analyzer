@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Result Analyzer</h1>
+
+    <div class="student-info">
+
+        <div class="input-box">
+            <label>Student Name</label>
+            <input type="text" id="studentName" placeholder="Enter Student Name">
+        </div>
+
+        <div class="input-box">
+            <label>Roll Number</label>
+            <input type="text" id="rollNumber" placeholder="Enter Roll Number">
+        </div>
+
+        <div class="input-box">
+            <label>Semester</label>
+            <input type="text" id="semester" placeholder="Enter Semester">
+        </div>
+
+    </div>
+
+    <h2>Subject Marks</h2>
+
+    <table>
+
+        <thead>
+
+        <tr>
+            <th>Subject</th>
+            <th>Marks (0-100)</th>
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        <tr>
+            <td>Mathematics</td>
+            <td><input type="number" class="marks" min="0" max="100"></td>
+        </tr>
+
+        <tr>
+            <td>Physics</td>
+            <td><input type="number" class="marks" min="0" max="100"></td>
+        </tr>
+
+        <tr>
+            <td>Chemistry</td>
+            <td><input type="number" class="marks" min="0" max="100"></td>
+        </tr>
+
+        <tr>
+            <td>English</td>
+            <td><input type="number" class="marks" min="0" max="100"></td>
+        </tr>
+
+        <tr>
+            <td>Computer Science</td>
+            <td><input type="number" class="marks" min="0" max="100"></td>
+        </tr>
+
+        </tbody>
+
+    </table>
+
+    <div class="button-group">
+
+        <button id="calculateBtn">
+            Calculate Result
+        </button>
+
+        <button id="resetBtn">
+            Reset
+        </button>
+
+    </div>
+
+    <div id="error" class="error"></div>
+
+    <div class="result-card">
+
+        <h2>Result Summary</h2>
+
+        <div class="result-item">
+            <span>Student Name</span>
+            <span id="displayName">-</span>
+        </div>
+
+        <div class="result-item">
+            <span>Roll Number</span>
+            <span id="displayRoll">-</span>
+        </div>
+
+        <div class="result-item">
+            <span>Semester</span>
+            <span id="displaySemester">-</span>
+        </div>
+
+        <hr>
+
+        <div class="result-item">
+            <span>Total Marks</span>
+            <span id="totalMarks">0</span>
+        </div>
+
+        <div class="result-item">
+            <span>Average Marks</span>
+            <span id="averageMarks">0</span>
+        </div>
+
+        <div class="result-item">
+            <span>Percentage</span>
+            <span id="percentage">0%</span>
+        </div>
+
+        <div class="result-item">
+            <span>Highest Marks</span>
+            <span id="highest">0</span>
+        </div>
+
+        <div class="result-item">
+            <span>Lowest Marks</span>
+            <span id="lowest">0</span>
+        </div>
+
+        <div class="result-item">
+            <span>Subjects Passed</span>
+            <span id="passSubjects">0</span>
+        </div>
+
+        <div class="result-item">
+            <span>Subjects Failed</span>
+            <span id="failSubjects">0</span>
+        </div>
+
+        <div class="result-item">
+            <span>Grade</span>
+            <span id="grade">-</span>
+        </div>
+
+        <div class="result-item">
+            <span>Overall Result</span>
+            <span id="result">-</span>
+        </div>
+
+        <div class="progress">
+
+            <div class="progress-bar" id="progressBar">
+                0%
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
