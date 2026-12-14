@@ -94,13 +94,11 @@ function calculateResult() {
         result = "PASS";
     }
 
-    // Display Student Info
 
     document.getElementById("displayName").textContent = studentName;
     document.getElementById("displayRoll").textContent = rollNumber;
     document.getElementById("displaySemester").textContent = semester;
 
-    // Display Result
 
     document.getElementById("totalMarks").textContent = total;
     document.getElementById("averageMarks").textContent = average.toFixed(2);
@@ -121,7 +119,6 @@ function calculateResult() {
         resultElement.className = "fail";
     }
 
-    // Progress Bar
 
     const progressBar = document.getElementById("progressBar");
 
